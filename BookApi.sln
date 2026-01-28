@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35818.85 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookApi", "BookApi\BookApi.csproj", "{BB53D4BD-C8C2-4198-A8D6-F86CB22CD141}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SingletonApp", "SingletonApp\SingletonApp.csproj", "{8FA00737-B90A-4636-A4B6-080992658308}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{BB53D4BD-C8C2-4198-A8D6-F86CB22CD141}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BB53D4BD-C8C2-4198-A8D6-F86CB22CD141}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BB53D4BD-C8C2-4198-A8D6-F86CB22CD141}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8FA00737-B90A-4636-A4B6-080992658308}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8FA00737-B90A-4636-A4B6-080992658308}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8FA00737-B90A-4636-A4B6-080992658308}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8FA00737-B90A-4636-A4B6-080992658308}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
