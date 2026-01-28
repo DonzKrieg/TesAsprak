@@ -1,0 +1,23 @@
+[
+  {
+    "Id": 1,
+    "Judul": "Tes Buku",
+    "Penulis": "Anonim",
+    "TahunTerbit": 2015,
+    "Tersedia": true
+  },
+  {
+    "Id": 2,
+    "Judul": "Tes Buku",
+    "Penulis": "Anonim",
+    "TahunTerbit": 2015,
+    "Tersedia": true
+  },
+  {
+    "Id": 3,
+    "Judul": "Tes lagi",
+    "Penulis": "Anonim lagi",
+    "TahunTerbit": 2017,
+    "Tersedia": true
+  }
+]
